@@ -6,10 +6,10 @@ const HeroSection = () => {
     <section className="hero-section">
       <div className="container">
         <h1 className="hero-title">
-          Lorem Ipsum <span>Dolor Sit</span>
+          React <span>POC Demo</span>
         </h1>
         <p className="hero-subtitle">
-          Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+          A hands-on proof-of-concept app showcasing core React concepts — components, hooks, routing, and more — all in one clean project.
         </p>
       </div>
     </section>

@@ -4,15 +4,42 @@ import FeatureCard from '../components/FeatureCard/FeatureCard';
 import Carousel from '../components/Carousel/Carousel';
 
 const features = [
-  { title: "Lorem Ipsum", description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.", icon: "🧩" },
-  { title: "Lorem Ipsum 2", description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.", icon: "📐" },
-  { title: "Lorem Ipsum 3", description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.", icon: "✨" }
+  {
+    title: '🧩 JSX — HTML in JavaScript',
+    description: 'JSX lets you write HTML-like syntax inside JavaScript. Every component in this project (Navbar, HeroSection, FeatureCard) returns JSX. Use {} to embed any JS expression — variables, functions, or ternaries — directly inside the markup.',
+    icon: '🧩',
+  },
+  {
+    title: '🛣️ React Router',
+    description: 'React Router enables multi-page navigation without reloading the browser. BrowserRouter wraps the app in main.jsx, Routes + Route in App.jsx map URLs to pages, and NavLink in Navbar highlights the active page automatically.',
+    icon: '🛣️',
+  },
+  {
+    title: '❓ Conditional Rendering',
+    description: 'React can show or hide elements based on conditions. In Carousel.jsx, a guard clause (if !items return null) prevents crashes on empty data. Indicator dots use a ternary to add the "active" CSS class only to the current slide.',
+    icon: '❓',
+  },
 ];
 
 const carouselSlides = [
-  { title: "Lorem Ipsum 1", description: "Excepteur sint occaecat cupidatat non proident.", color: "linear(to-r, blue.700, blue.500)" },
-  { title: "Lorem Ipsum 2", description: "Nemo enim ipsam voluptatem quia voluptas sit aspernatur.", color: "linear(to-r, teal.600, teal.400)" },
-  { title: "Lorem Ipsum 3", description: "Neque porro quisquam est, qui dolorem ipsum.", color: "linear(to-r, gray.700, gray.500)" }
+  {
+    title: '⚛️ useState — Managing State',
+    description:
+      'Used in Carousel.jsx to track the current slide index. useState(0) gives us currentIndex and setCurrentIndex. Every time the user clicks Next/Prev or the timer fires, setCurrentIndex updates the value and React re-renders the carousel to show the new slide.',
+    color: 'linear-gradient(135deg, #1e40af, #3b82f6)',
+  },
+  {
+    title: '⏰ useEffect — Side Effects',
+    description:
+      'Used in Carousel.jsx to set up a 5-second auto-slide timer using setInterval. The cleanup function (return () => clearInterval) stops the timer when the component unmounts, preventing memory leaks.',
+    color: 'linear-gradient(135deg, #0d9488, #2dd4bf)',
+  },
+  {
+    title: '📦 Props & .map() — Data Flow',
+    description:
+      'Used in Home.jsx where a features array is mapped to FeatureCard components. Each card receives title, description, and icon as props via the spread operator {...f}. Props flow one-way from parent to child, keeping components reusable.',
+    color: 'linear-gradient(135deg, #7c3aed, #a78bfa)',
+  },
 ];
 
 const Home = () => {
@@ -26,7 +53,7 @@ const Home = () => {
         </div>
 
         <div style={{ marginTop: '60px' }}>
-          <h2 className="section-title">Lorem Ipsum Dolor</h2>
+          <h2 className="section-title">Key React Concepts Used</h2>
           <Carousel items={carouselSlides} />
         </div>
       </div>
