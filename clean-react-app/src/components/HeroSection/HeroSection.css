@@ -1,0 +1,27 @@
+/* ===== HERO SECTION ===== */
+.hero-section {
+  background-color: #1a2b4a;
+  color: white;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.hero-title {
+  font-size: 42px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #ffffff;
+  letter-spacing: -0.5px;
+}
+
+.hero-title span {
+  color: #93c5fd; /* soft blue */
+}
+
+.hero-subtitle {
+  font-size: 18px;
+  color: #bfdbfe;
+  max-width: 640px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
